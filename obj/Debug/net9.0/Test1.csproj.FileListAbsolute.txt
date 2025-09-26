@@ -1,0 +1,42 @@
+C:\School\M319\C#\Test1\bin\Debug\net9.0\Test1.exe
+C:\School\M319\C#\Test1\bin\Debug\net9.0\Test1.deps.json
+C:\School\M319\C#\Test1\bin\Debug\net9.0\Test1.runtimeconfig.json
+C:\School\M319\C#\Test1\bin\Debug\net9.0\Test1.dll
+C:\School\M319\C#\Test1\bin\Debug\net9.0\Test1.pdb
+C:\School\M319\C#\Test1\obj\Debug\net9.0\Test1.GeneratedMSBuildEditorConfig.editorconfig
+C:\School\M319\C#\Test1\obj\Debug\net9.0\Test1.AssemblyInfoInputs.cache
+C:\School\M319\C#\Test1\obj\Debug\net9.0\Test1.AssemblyInfo.cs
+C:\School\M319\C#\Test1\obj\Debug\net9.0\Test1.csproj.CoreCompileInputs.cache
+C:\School\M319\C#\Test1\obj\Debug\net9.0\Test1.dll
+C:\School\M319\C#\Test1\obj\Debug\net9.0\refint\Test1.dll
+C:\School\M319\C#\Test1\obj\Debug\net9.0\Test1.pdb
+C:\School\M319\C#\Test1\obj\Debug\net9.0\Test1.genruntimeconfig.cache
+C:\School\M319\C#\Test1\obj\Debug\net9.0\ref\Test1.dll
+C:\School\M319\C#\Block1\bin\Debug\net9.0\Test1.exe
+C:\School\M319\C#\Block1\bin\Debug\net9.0\Test1.deps.json
+C:\School\M319\C#\Block1\bin\Debug\net9.0\Test1.runtimeconfig.json
+C:\School\M319\C#\Block1\bin\Debug\net9.0\Test1.dll
+C:\School\M319\C#\Block1\bin\Debug\net9.0\Test1.pdb
+C:\School\M319\C#\Block1\obj\Debug\net9.0\Test1.GeneratedMSBuildEditorConfig.editorconfig
+C:\School\M319\C#\Block1\obj\Debug\net9.0\Test1.AssemblyInfoInputs.cache
+C:\School\M319\C#\Block1\obj\Debug\net9.0\Test1.AssemblyInfo.cs
+C:\School\M319\C#\Block1\obj\Debug\net9.0\Test1.csproj.CoreCompileInputs.cache
+C:\School\M319\C#\Block1\obj\Debug\net9.0\Test1.dll
+C:\School\M319\C#\Block1\obj\Debug\net9.0\refint\Test1.dll
+C:\School\M319\C#\Block1\obj\Debug\net9.0\Test1.pdb
+C:\School\M319\C#\Block1\obj\Debug\net9.0\Test1.genruntimeconfig.cache
+C:\School\M319\C#\Block1\obj\Debug\net9.0\ref\Test1.dll
+C:\School\M319\C#\Block1 - Kopie\bin\Debug\net9.0\Test1.exe
+C:\School\M319\C#\Block1 - Kopie\bin\Debug\net9.0\Test1.deps.json
+C:\School\M319\C#\Block1 - Kopie\bin\Debug\net9.0\Test1.runtimeconfig.json
+C:\School\M319\C#\Block1 - Kopie\bin\Debug\net9.0\Test1.dll
+C:\School\M319\C#\Block1 - Kopie\bin\Debug\net9.0\Test1.pdb
+C:\School\M319\C#\Block1 - Kopie\obj\Debug\net9.0\Test1.GeneratedMSBuildEditorConfig.editorconfig
+C:\School\M319\C#\Block1 - Kopie\obj\Debug\net9.0\Test1.AssemblyInfoInputs.cache
+C:\School\M319\C#\Block1 - Kopie\obj\Debug\net9.0\Test1.AssemblyInfo.cs
+C:\School\M319\C#\Block1 - Kopie\obj\Debug\net9.0\Test1.csproj.CoreCompileInputs.cache
+C:\School\M319\C#\Block1 - Kopie\obj\Debug\net9.0\Test1.dll
+C:\School\M319\C#\Block1 - Kopie\obj\Debug\net9.0\refint\Test1.dll
+C:\School\M319\C#\Block1 - Kopie\obj\Debug\net9.0\Test1.pdb
+C:\School\M319\C#\Block1 - Kopie\obj\Debug\net9.0\Test1.genruntimeconfig.cache
+C:\School\M319\C#\Block1 - Kopie\obj\Debug\net9.0\ref\Test1.dll
