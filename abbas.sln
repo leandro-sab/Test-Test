@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "abbas", "abbas.csproj", "{FED720F8-35CA-17FF-3AAC-51B0153B46C2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FED720F8-35CA-17FF-3AAC-51B0153B46C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FED720F8-35CA-17FF-3AAC-51B0153B46C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FED720F8-35CA-17FF-3AAC-51B0153B46C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FED720F8-35CA-17FF-3AAC-51B0153B46C2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C674D466-807E-46FC-881E-B6C43FCC882A}
+	EndGlobalSection
+EndGlobal

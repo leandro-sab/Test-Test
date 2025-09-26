@@ -1,0 +1,14 @@
+C:\School\M319\C#\abbas\bin\Debug\net9.0\abbas.exe
+C:\School\M319\C#\abbas\bin\Debug\net9.0\abbas.deps.json
+C:\School\M319\C#\abbas\bin\Debug\net9.0\abbas.runtimeconfig.json
+C:\School\M319\C#\abbas\bin\Debug\net9.0\abbas.dll
+C:\School\M319\C#\abbas\bin\Debug\net9.0\abbas.pdb
+C:\School\M319\C#\abbas\obj\Debug\net9.0\abbas.GeneratedMSBuildEditorConfig.editorconfig
+C:\School\M319\C#\abbas\obj\Debug\net9.0\abbas.AssemblyInfoInputs.cache
+C:\School\M319\C#\abbas\obj\Debug\net9.0\abbas.AssemblyInfo.cs
+C:\School\M319\C#\abbas\obj\Debug\net9.0\abbas.csproj.CoreCompileInputs.cache
+C:\School\M319\C#\abbas\obj\Debug\net9.0\abbas.dll
+C:\School\M319\C#\abbas\obj\Debug\net9.0\refint\abbas.dll
+C:\School\M319\C#\abbas\obj\Debug\net9.0\abbas.pdb
+C:\School\M319\C#\abbas\obj\Debug\net9.0\abbas.genruntimeconfig.cache
+C:\School\M319\C#\abbas\obj\Debug\net9.0\ref\abbas.dll
